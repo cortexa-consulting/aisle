@@ -1,19 +1,29 @@
 # Changelog
 
+## 1.2.4 (2026-12-11)
+
+- **Wording that Anthropic's plugin directory can accept.** The directory's
+  automatic check refused 1.2.3 for words that read like setup steps or web
+  addresses. The read-me now says how to add AISLE from the directory, it
+  and the security policy and code of conduct name the Cortexa Consulting
+  website instead of linking to it, and five skills describe saving a file
+  in plainer words.
+  What every skill does is unchanged.
+- The code of conduct is now a short one of our own.
+
 ## 1.2.3 (2026-11-10)
 
 - **New display name: AISLE by Cortexa Consulting.** "AISLE" on its own is
   already the name of another listing in Anthropic's plugin directory. The
-  skills, the plugin name (`cortexa-aisle`) and how you install it are
+  skills, the plugin name (`cortexa-aisle`) and how you add it are
   unchanged.
 
 ## 1.2.2 (2026-11-09)
 
 - **New plugin name: `cortexa-aisle`.** The display name is still AISLE.
-  Install with `/plugin install cortexa-aisle@cortexa`, and skills start
-  with `cortexa-aisle:` (for example `cortexa-aisle:inbox-triage`). If you
-  installed `aisle` before, remove it and install `cortexa-aisle`; nothing
-  else changes.
+  Skills start with `cortexa-aisle:` (for example
+  `cortexa-aisle:inbox-triage`). If you added `aisle` before, remove it and
+  add `cortexa-aisle`; nothing else changes.
 - Every skill's description is now quoted, so the colons in it can't be
   misread by a strict reader. The wording is unchanged.
 - Removed the social preview image from the repository. GitHub keeps its

@@ -47,7 +47,7 @@ replace the navy and the accent; the layout stays.
 - **Font, in this order:** Avenir Next LT Pro (a Microsoft 365 cloud font),
   then Gotham where the person has it, then Avenir, then Segoe UI. **Never
   Calibri**, even as a fallback. Name Avenir Next LT Pro in the file (Office
-  downloads it); use Gotham only when the person says they have it. Set it
+  fetches it); use Gotham only when the person says they have it. Set it
   everywhere a default lives: the theme's heading and body fonts, the
   document defaults and the Normal style, not only the text you write, then
   check those in the saved file.

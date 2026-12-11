@@ -42,7 +42,7 @@ body:
       label: Where were you using it?
       options:
         - Claude Desktop
-        - claude.ai
+        - Claude on the web
         - Claude Code
         - Other
     validations:

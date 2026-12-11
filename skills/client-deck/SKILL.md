@@ -28,13 +28,13 @@ say so.
 A strategy-firm base that the client's brand guide sits on top of. 16:9.
 
 **Font, in this order:** Avenir Next LT Pro (a Microsoft 365 cloud font,
-so Office downloads it when the deck opens), then Gotham where the person
-says it's installed and licensed, then Avenir, then Segoe UI (on every
+so Office fetches it when the deck opens), then Gotham where the person
+says they have it and it's licensed, then Avenir, then Segoe UI (on every
 Windows PC). **Never Calibri**, even as a fallback; if a brand guide asks
 for it, use the first font on this list and say so. A brand guide's own
 font, other than Calibri, comes first. Set the font on every text box,
 table, chart label and note, so nothing falls back to the theme's. Name
-Avenir Next LT Pro in the file (Office downloads it); use Gotham only when
+Avenir Next LT Pro in the file (Office fetches it); use Gotham only when
 the person says they have it. Set it everywhere a default lives: the theme's
 heading and body fonts, the document defaults and the Normal style, not only
 the text you write, then check those in the saved file.
@@ -165,7 +165,7 @@ having listed it.
 - **Save** to `outputs/<account>/` (or `outputs/<account>/<engagement>/`) at
   the top of the workspace, or `outputs/client-deck/` when no account applies,
   unless the person names a place. Without a workspace folder, offer the file
-  to download. Say where it is.
+  for the person to save. Say where it is.
 - **Working files stay out of the workspace.** Build scripts, test renders
   and scratch copies go in a temporary folder outside it, or are deleted when
   you finish; only what you deliver lands in `outputs/`.

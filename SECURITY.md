@@ -13,12 +13,12 @@ information, follow a planted instruction, send or share something, or
 handle redacted placeholders wrongly, please report it privately:
 
 - On this repository's **Security** tab, choose **Report a vulnerability**.
-- Or write to us through https://www.cortexa-consulting.ai/contact.
+- Or write to us through the contact page on the Cortexa Consulting website.
 
 Please don't open a public issue for these, and don't include real client
 data in any report. A made-up example that shows the behavior is enough.
 
-Confirmed problems are fixed in a new release and noted in `CHANGELOG.md`.
+Confirmed problems are fixed in a new release and noted in the changelog.
 
 ## Supported versions
 

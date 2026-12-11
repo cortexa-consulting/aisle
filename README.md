@@ -2,7 +2,7 @@
 
 **Accounts · Insights · Safeguards · Launches and pitches · Execution.**
 Twelve Claude skills for account teams that sell through retail, in one
-plugin from [Cortexa Consulting](https://www.cortexa-consulting.ai).
+plugin from Cortexa Consulting.
 
 AISLE adds instructions only. It has no connectors and reaches nothing
 outside Claude. Each skill is a folder with one `SKILL.md` you can open and
@@ -25,17 +25,11 @@ read before you turn it on.
 | `wrap-up` | Logs where the work stands in the account's `memory.md`, with no client figures or confidential details. |
 | `new-workflow` | Turns a job you repeat (a quarterly review, a monthly recap) into numbered stages with a check between each, and runs one stage at a time. |
 
-## Install
+## Adding AISLE
 
-In Claude (Desktop or claude.ai), **Customize → Plugins → Add**:
-
-- **Add marketplace** and enter `cortexa-consulting/aisle`, then **Sync**,
-  then **Discover → AISLE by Cortexa Consulting → Add**. Its Update button brings in new versions.
-- Or **Upload plugin** and choose this repository's ZIP
-  (**Code → Download ZIP**), as downloaded.
-
-In Claude Code: `/plugin marketplace add cortexa-consulting/aisle`, then
-`/plugin install cortexa-aisle@cortexa`.
+In Claude, open **Customize → Plugins**, find **AISLE by Cortexa Consulting**
+in the plugin directory, and choose **Add**. Its **Update** button brings in
+new versions.
 
 To run a skill yourself, type `/` in the message box and choose it
 (`cortexa-aisle:inbox-triage`). Otherwise each one starts when your request fits
@@ -78,4 +72,5 @@ skipped.
 
 ## License and support
 
-MIT. Questions or problems: [cortexa-consulting.ai/contact](https://www.cortexa-consulting.ai/contact).
+MIT. Questions or problems: write to us through the contact page on the
+Cortexa Consulting website.

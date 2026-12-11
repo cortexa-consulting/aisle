@@ -83,7 +83,7 @@ having listed it.
 - **Save** to `outputs/<account>/` (or `outputs/<account>/<engagement>/`) at
   the top of the workspace, or `outputs/sell-through-recap/` when no account
   applies, unless the person names a place. Without a workspace folder, offer
-  the file to download. Say where it is.
+  the file for the person to save. Say where it is.
 - **Working files stay out of the workspace.** Build scripts, test renders
   and scratch copies go in a temporary folder outside it, or are deleted when
   you finish; only what you deliver lands in `outputs/`.

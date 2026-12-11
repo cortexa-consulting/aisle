@@ -55,7 +55,7 @@ replace the navy and the accent; the layout stays.
 - **Font, in this order:** Avenir Next LT Pro (a Microsoft 365 cloud font),
   then Gotham where the person has it, then Avenir, then Segoe UI. **Never
   Calibri**, even as a fallback. Name Avenir Next LT Pro in the file (Office
-  downloads it); use Gotham only when the person says they have it. Set it
+  fetches it); use Gotham only when the person says they have it. Set it
   everywhere a default lives: the theme's heading and body fonts, the
   document defaults and the Normal style, not only the text you write, then
   check those in the saved file.
@@ -110,7 +110,7 @@ having listed it.
 - **Save** to `outputs/<account>/` (or `outputs/<account>/<engagement>/`) at
   the top of the workspace, or `outputs/store-visit-report/` when no account
   applies, unless the person names a place. Without a workspace folder, offer
-  the file to download. Say where it is.
+  the file for the person to save. Say where it is.
 - **Working files stay out of the workspace.** Build scripts, test renders
   and scratch copies go in a temporary folder outside it, or are deleted when
   you finish; only what you deliver lands in `outputs/`.

@@ -49,8 +49,8 @@ Build spreadsheets other people can use and trust after you hand them over.
 9. **A finished look.** Every sheet a person reads should open like a
    finished client file:
    - **the font, in this order:** Avenir Next LT Pro (a Microsoft 365
-     cloud font, so Office downloads it when the file opens), then Gotham
-     where the person says it's installed and licensed, then Avenir, then
+     cloud font, so Office fetches it when the file opens), then Gotham
+     where the person says they have it and it's licensed, then Avenir, then
      Segoe UI. **Never Calibri**, even as a fallback or when a brand guide
      asks for it (use the first font on this list and say so). Set it as
      the workbook's default (Normal) style as well as on every cell,
@@ -104,7 +104,7 @@ having listed it.
 - **Save** to `outputs/<account>/` (or `outputs/<account>/<engagement>/`) at
   the top of the workspace, or `outputs/excel-grid/` when no account applies,
   unless the person names a place. Without a workspace folder, offer the file
-  to download. Say where it is.
+  for the person to save. Say where it is.
 - **Working files stay out of the workspace.** Build scripts, test renders
   and scratch copies go in a temporary folder outside it, or are deleted when
   you finish; only what you deliver lands in `outputs/`.
