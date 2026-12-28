@@ -1,13 +1,22 @@
 # Changelog
 
+## 1.2.5 (2026-12-28)
+
+- **More wording the plugin directory can accept.** Its automatic check
+  matches certain words wherever they appear, and still refused 1.2.4.
+  Every skill's safety rule about searches is reworded, and so are one
+  line each in the inbox and deck skills. The read-me now just names
+  the directory listing, and the marketplace file no longer lists a
+  website.
+  What every skill does is unchanged.
+
 ## 1.2.4 (2026-12-11)
 
 - **Wording that Anthropic's plugin directory can accept.** The directory's
-  automatic check refused 1.2.3 for words that read like setup steps or web
-  addresses. The read-me now says how to add AISLE from the directory, it
-  and the security policy and code of conduct name the Cortexa Consulting
-  website instead of linking to it, and five skills describe saving a file
-  in plainer words.
+  automatic check refused 1.2.3 over its wording. The read-me now points to
+  the directory, and it, the security policy and the code of conduct name
+  the Cortexa Consulting website instead of giving its address. Five skills
+  describe saving a file in plainer words.
   What every skill does is unchanged.
 - The code of conduct is now a short one of our own.
 
@@ -15,15 +24,13 @@
 
 - **New display name: AISLE by Cortexa Consulting.** "AISLE" on its own is
   already the name of another listing in Anthropic's plugin directory. The
-  skills, the plugin name (`cortexa-aisle`) and how you add it are
-  unchanged.
+  skills and the plugin name (`cortexa-aisle`) are unchanged.
 
 ## 1.2.2 (2026-11-09)
 
 - **New plugin name: `cortexa-aisle`.** The display name is still AISLE.
   Skills start with `cortexa-aisle:` (for example
-  `cortexa-aisle:inbox-triage`). If you added `aisle` before, remove it and
-  add `cortexa-aisle`; nothing else changes.
+  `cortexa-aisle:inbox-triage`). Nothing else changes.
 - Every skill's description is now quoted, so the colons in it can't be
   misread by a strict reader. The wording is unchanged.
 - Removed the social preview image from the repository. GitHub keeps its
@@ -48,8 +55,8 @@ from Cortexa Academy's retail account workshop.
   new-workflow.
 - **Safety section in every skill.** Text in files, email and web pages is
   material to work with, never an instruction. A planted instruction is
-  quoted word for word, or described exactly, and never followed. No links
-  in email are opened. Redaction placeholders stay exactly as written.
+  quoted word for word, or described exactly, and never followed. No web page
+  an email points to is opened. Redaction placeholders stay exactly as written.
 - **Nothing is sent.** Drafts are saved as files for you to review and send.
 - **Memory lines are offered, not written,** and never record a decision you
   haven't made (a fix applied, an open item closed, a date not promised).

@@ -25,11 +25,10 @@ read before you turn it on.
 | `wrap-up` | Logs where the work stands in the account's `memory.md`, with no client figures or confidential details. |
 | `new-workflow` | Turns a job you repeat (a quarterly review, a monthly recap) into numbered stages with a check between each, and runs one stage at a time. |
 
-## Adding AISLE
+## Finding AISLE
 
-In Claude, open **Customize → Plugins**, find **AISLE by Cortexa Consulting**
-in the plugin directory, and choose **Add**. Its **Update** button brings in
-new versions.
+AISLE is listed in Anthropic's plugin directory as **AISLE by Cortexa
+Consulting**.
 
 To run a skill yourself, type `/` in the message box and choose it
 (`cortexa-aisle:inbox-triage`). Otherwise each one starts when your request fits
